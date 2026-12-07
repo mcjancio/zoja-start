@@ -1,0 +1,56 @@
+{
+  "permissions": {
+    "deny": [
+      "mcp__*delete*",
+      "mcp__*trash*",
+      "mcp__*remove*",
+      "Bash(git push *)",
+      "Bash(format *)",
+      "PowerShell(Format-Volume *)"
+    ],
+    "ask": [
+      "mcp__*send*",
+      "mcp__*forward*",
+      "mcp__*reply*",
+      "mcp__*publish*",
+      "mcp__*post*",
+      "mcp__*update_site*",
+      "mcp__*import_zip*",
+      "mcp__*restore_version*",
+      "mcp__*create_site*",
+      "mcp__*create_event*",
+      "mcp__*update_event*",
+      "mcp__*respond_to_event*",
+      "Bash(rm *)",
+      "Bash(rmdir *)",
+      "Bash(del *)",
+      "PowerShell(Remove-Item *)",
+      "PowerShell(Clear-Content *)",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(ssh *)",
+      "Bash(scp *)",
+      "PowerShell(Invoke-WebRequest *)",
+      "PowerShell(Invoke-RestMethod *)",
+      "PowerShell(Start-BitsTransfer *)"
+    ],
+    "allow": [
+      "PowerShell(powershell -NoProfile -ExecutionPolicy Bypass -File narzedzia\\kopia.ps1 -Przed)",
+      "Bash(powershell -NoProfile -ExecutionPolicy Bypass -File narzedzia\\kopia.ps1 -Przed)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"${CLAUDE_PROJECT_DIR}/narzedzia/kopia.ps1\" -Hak",
+            "timeout": 120
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+---
+name: zalegle-faktury
+description: Pokazuje faktury sprzedaży po terminie płatności i przygotowuje przypomnienia dla klientów w trzech stopniach. Używaj, gdy właściciel pisze „kto mi zalega”, „zaległe faktury”, „niezapłacone faktury”, „przypomnij o płatności”, „kto nie zapłacił”, „ściągnij należności”.
+---
+
+# Zaległe faktury
+
+Cel: lista faktur po terminie z sumą i gotowe szkice przypomnień, które właściciel zatwierdza pojedynczo.
+
+## Skąd bierzesz dane
+
+Sprawdź po kolei i użyj pierwszego źródła, które działa:
+
+1. **Fakturownia podłączona do Claude.** Jeśli masz narzędzia Fakturowni, pobierz faktury sprzedaży nieopłacone i częściowo opłacone. Połączenie Fakturowni działa tylko do odczytu, więc niczego w niej nie zmienisz.
+2. **Plik w `teczka/`.** Lista faktur wyeksportowana z programu (ifirma, Fakturownia, wFirma, inFakt, Excel) jako CSV albo XLSX. Polskie programy zapisują CSV zwykle ze średnikiem jako separatorem i przecinkiem w kwotach (1 234,56). Jeśli polskie litery w nazwach wychodzą zniekształcone, przeczytaj plik jeszcze raz w kodowaniu Windows-1250. Weź najnowszy plik. Jeśli jest starszy niż 7 dni, powiedz to i zapytaj, czy pracować na nim, czy właściciel wrzuci świeży.
+3. **Nic z powyższych.** Powiedz właścicielowi, jak zrobić eksport: w programie do faktur lista faktur sprzedaży, filtr „nieopłacone”, eksport do CSV albo Excela, plik wrzucić do folderu `teczka/`. Na tym kończysz.
+
+W pliku szukasz kolumn: numer, nabywca, data wystawienia, termin płatności, kwota brutto, zapłacono albo pozostało, status. Nazwy kolumn bywają różne; jeśli nie masz pewności, która jest która, pokaż trzy pierwsze wiersze i zapytaj.
+
+Zanim pokażesz listę, uzgadniasz karty z danymi (zasada „Faktury i wpłaty” w `CLAUDE.md`): wpłaty i nowe faktury trafiają na karty, a to, co jest tylko na kartach (wpłata częściowa, faktura podana przez właściciela), doliczasz do listy. Klient z zaległą fakturą i bez karty trafia do `sprawy/bez-karty.md`; przypomnienie dla niego zapisujesz w tej linii, a kartę zakładasz, gdy właściciel potwierdzi, że chce się nim zająć.
+
+## Co pokazujesz
+
+Tabela posortowana od najstarszej zaległości:
+
+| Klient | Faktura | Termin | Dni po terminie | Do zapłaty brutto |
+
+Pod tabelą: liczba faktur, suma, i jedno zdanie o największej zaległości. Faktury wstrzymane (z blokadą na karcie) stoją pod tabelą osobno, z powodem i dniem powrotu, i nie wchodzą do tej sumy; ich sumę podajesz obok. Faktur, którym termin jeszcze nie minął, nie pokazujesz. Faktury do 2 dni po terminie pokazujesz osobno jako „dopiero co minął termin, jeszcze nie przypominam” (przelew może być w drodze).
+
+Jeśli dane mogą być nieaktualne (plik sprzed kilku dni), mówisz to wprost: ktoś mógł zapłacić wczoraj.
+
+## Przypomnienia
+
+1. Zapytaj, komu przygotować przypomnienia: wszystkim, czy wybranym. Właściciel może kogoś wyłączyć („temu nie, rozmawiałem z nim”); zapisz to w karcie klienta w `sprawy/`.
+2. Dla każdej faktury wybierz stopień z `wzory/przypomnienie.md`:
+   - 3 do 13 dni: stopień 1,
+   - 14 do 29 dni: stopień 2,
+   - 30 dni i więcej: stopień 3.
+   Sprawdź kartę klienta: jeśli ten stopień już był wysłany, zaproponuj następny albo telefon.
+   Stopień 3 mówi o wcześniejszych przypomnieniach, więc wolno go użyć tylko wtedy, gdy w karcie klienta jest zapisane wcześniejsze przypomnienie o tej fakturze. Jeśli żadnego nie było, użyj stopnia 2, nawet gdy faktura jest 60 dni po terminie.
+3. Wypełnij wzór danymi faktury. Dopasuj formę do `firma/jak-piszemy.md` (jeśli plik jej nie podaje, przyjmij „Pan/Pani” i podpis z `firma/o-firmie.md` i zaznacz to pod szkicem), a rodzaj gramatyczny („będę musiał” albo „będę musiała”) do właściciela. Przy częściowej wpłacie podaj kwotę, która została do zapłaty, a nie całą kwotę faktury. Kilka faktur jednego klienta łączysz w jedno przypomnienie z listą.
+4. Adres e-mail klienta weź z programu do faktur, z karty klienta albo z poczty. Jeśli go nie masz, zapytaj.
+5. Pokaż każdy szkic: do kogo, temat, treść.
+6. Po „tak” dla danego szkicu:
+   - jeśli poczta jest podłączona, zapisz go jako wersję roboczą w skrzynce właściciela albo wyślij, jeśli właściciel wyraźnie powiedział „wyślij”;
+   - jeśli poczty nie ma, zapisz wszystkie zatwierdzone przypomnienia w jednym pliku `gotowe/RRRR-MM-DD-przypomnienia-o-platnosci.md` (adres, temat, treść) i podaj właścicielowi treść do skopiowania.
+7. Stopień 3 zawsze pokazujesz osobno z pytaniem, czy na pewno w tej formie, i przypominasz, że dalsze kroki warto omówić z prawnikiem.
+8. W karcie klienta dopisz wpis w historii z nagłówkiem „przypomnienie o zapłacie”: faktura, stopień, „przygotowane” albo „wysłane”. Z tych wpisów sprawdzasz potem, który stopień już był. W bloku „Stan” tej sprawy etapu nie zmieniasz, rozliczenie zostaje `do zapłaty`. Gdy właściciel wysyła sam i jeszcze tego nie potwierdził, krok brzmi „wysłać przypomnienie o zapłacie”, ruch `my`; po wysłaniu „sprawdzić wpłatę”, ruch `klient`, termin za 7 dni. Dopisz wiersz do dziennika.
+
+## Zasady
+
+- W programie do faktur niczego nie zmieniasz. Na kartach oznaczasz wpłatę tylko wtedy, gdy masz podstawę z tabeli w `/sprawy` (program, aktualna lista, właściciel widzi wpłatę na koncie); sam upływ czasu ani mail klienta nią nie są.
+- Nie doliczasz odsetek ani opłat i nie grozisz. Tylko to, co jest we wzorze.
+- Nie wysyłasz przypomnienia do osoby prywatnej na adres, którego nie podała sama firmie.
+- Przed pokazaniem listy sprawdź w poczcie (jeśli jest podłączona), czy klient nie napisał w ostatnich dniach o płatności. Jeśli napisał, zaznacz to przy fakturze.
+- Jeden klient dostaje jedno przypomnienie na raz.
+- **Spór wstrzymuje przypomnienie.** Jeśli z karty klienta albo z poczty wynika reklamacja, spór o kwotę, uzgodnione raty albo obietnica zapłaty z datą, która jeszcze nie minęła, nie przygotowujesz przypomnienia. Pokazujesz fakturę osobno jako „wstrzymana” i, jeśli na karcie nie ma jeszcze blokady, pytasz właściciela, co ustalono. Każde wstrzymanie zapisujesz w polu „Blokada” sprawy jednym zdaniem z trzema rzeczami: powód, dzień, w którym wracasz do tematu, i warunek, po którym przypomnienia ruszają znowu (na przykład „rata 2 000 zł do 15.12; gdy nie wpłynie, wracamy do przypomnień”). Słów „do wyjaśnienia” tu nie używasz: w polu „Rozliczenie” znaczą co innego (kwoty się nie zgadzają). Wstrzymania bez daty nie zapisujesz: pytasz o nią. Gdy dzień minął, a pieniędzy nie ma: faktura z obietnicą zapłaty albo ratą wraca na zwykłą listę z dopiskiem, co było ustalone. Faktura wstrzymana reklamacją albo sporem na zwykłą listę nie wraca i przypomnienia nie dostaje, dopóki właściciel nie zdejmie blokady: zostaje w grupie „wstrzymane” z dopiskiem „minął dzień powrotu, wrócić do sporu” (tak samo jak w `/sprawy`, gdzie przechodzi do „Twojego ruchu”). W sumie należności jest zawsze, osobnym wierszem.
+- **Sprawdzenie tuż przed wyjściem.** Zanim zapiszesz wersję roboczą albo wyślesz przypomnienie, odczytaj status tej faktury jeszcze raz w programie do faktur. Jeśli pracujesz na pliku, a nie na programie, zapytaj właściciela jednym zdaniem, czy od dnia eksportu ten klient nie zapłacił. Bez tej odpowiedzi przypomnienie zostaje szkicem w `gotowe/`. Gdy właściciel wysyła sam, nie pytasz osobno: pod zatwierdzonym szkicem dodajesz zdanie „zanim wyślesz, sprawdź na koncie, czy wpłata nie przyszła po …” z dniem danych.
+- Listę zaczynasz od zdania, z jakiego dnia i z jakiego źródła są dane.
