@@ -57,7 +57,7 @@ Etapy pracy, zawsze tymi słowami:
 4. `w realizacji`
 5. `wykonane` (praca skończona; jeśli firma robi odbiory, także odebrana)
 
-Gdy z karty nie wynika, na którym etapie jest praca, wpisujesz `nieustalony` i pytasz. Etapu nie zgadujesz.
+Gdy z karty nie wynika, na którym etapie jest praca, wpisujesz `nieustalony` i pytasz. Etapu nie zgadujesz. Wyjątek: blok założony dla samej faktury (z listy faktur albo przy przypomnieniu o zapłacie) dostaje `nieustalony` bez pytania i bez wiersza `PYTANIE:`; o pracę pytasz dopiero wtedy, gdy rozmowa dotyczy tego klienta.
 
 Firma, która nie wysyła ofert (na przykład gabinet z wizytami albo sklep), pomija etapy, których nie ma. Zapisz w `firma/o-firmie.md`, w sekcji o tygodniu, jednym zdaniem, jakich etapów firma używa, i trzymaj się tego.
 
@@ -75,7 +75,7 @@ Dawne słowa na kartach (`faktura czeka`, `opłacone w części`, `opłacone`) c
 
 Gdy sprawa nie ma wartości ze źródłem, nie wiesz, czy faktury pokrywają całość: wpisujesz `wpłacono część, … zł; wartość sprawy bez źródła` i pytasz o wartość.
 
-Na liście „Faktury” każda faktura ma wiersz: numer, czego dotyczy (zaliczka, etap, końcowa, całość), dzień wystawienia (jeśli go znasz; na starszych kartach go nie ma i nie uzupełniasz na siłę), kwota do zapłaty z tego dokumentu, termin płatności, stan i w nawiasie źródło z datą. Stan to „nieopłacona”, „opłacona” z datą wpłaty albo wpłata częściowa: „wpłacono 20 000,00 zł 2026-11-14, zostało 21 820,00 zł”. Fakturę poznajesz po numerze i kliencie razem, nie po samym numerze. Fakturę dopisujesz do tej sprawy, której dotyczy.
+Na liście „Faktury” każda faktura ma wiersz: numer, czego dotyczy (zaliczka, etap, końcowa, całość; gdy tego nie wiesz, „nieustalone”), dzień wystawienia (jeśli go znasz; na starszych kartach go nie ma i nie uzupełniasz na siłę), kwota do zapłaty z tego dokumentu, termin płatności, stan i w nawiasie źródło z datą. Stan to „nieopłacona”, „opłacona” z datą wpłaty albo wpłata częściowa: „wpłacono 20 000,00 zł 2026-11-14, zostało 21 820,00 zł” (dzień wpłaty pomijasz, gdy go nie znasz). Fakturę poznajesz po numerze i kliencie razem, nie po samym numerze. Fakturę dopisujesz do tej sprawy, której dotyczy.
 
 **Faktura końcowa.** Gdy faktura końcowa pokazuje całą cenę i odlicza wcześniejszą zaliczkę, wpisujesz obie liczby („końcowa, całość 15 000,00 zł brutto, po odliczeniu zaliczki do zapłaty 10 000,00 zł”) i do rachunków bierzesz tylko kwotę do zapłaty: tej samej zaliczki nie liczysz dwa razy. Gdy właściciel podaje przy fakturze końcowej jedną kwotę, przyjmujesz, że to kwota do zapłaty z tej faktury, czyli reszta po wcześniejszych zaliczkach, zapisujesz ją od razu i mówisz to jednym zdaniem („przyjęłam, że 13 680 zł to reszta po zaliczce, razem z nią 19 680 zł”). Pytasz tylko wtedy, gdy ta kwota jest równa wartości sprawy albo od niej większa, a sprawa ma już zaliczkę: wtedy wygląda na całość. Do czasu odpowiedzi wpisujesz ją jako całość, a w rozliczeniu dodajesz „do wyjaśnienia: czy faktura końcowa obejmuje zaliczkę”.
 
@@ -123,7 +123,7 @@ W wierszu na ekranie umowa stała pokazuje: stawkę i okres, do którego miesią
 - Etap zapisany innymi słowami („czekamy na decyzję”) poprawiasz na etap z listy tylko wtedy, gdy w historii jest zdarzenie, które go potwierdza (wpis o wysłaniu oferty, o wejściu ekipy). Gdy takiego wpisu nie ma, wpisujesz `nieustalony`. Poprawkę zaznaczasz w wierszu sprawy.
 - Dawne etapy `faktura wystawiona` i `zapłacone` zamieniasz na etap pracy potwierdzony w historii, a gdy go tam nie ma, na `nieustalony`. Fakturę przenosisz do listy „Faktury”.
 - Karta bez bloku „Stan”: jeśli z historii wynika etap, następny krok i kto ma ruch, zakładasz blok sama, termin zostawiasz pusty i pokazujesz sprawę w „Bez opieki” z dopiskiem „założyłam blok, brakuje terminu”. Jeśli z historii to nie wynika, pokazujesz kartę w „Bez opieki” i dajesz jej uzupełnienie do propozycji na końcu.
-- Faktura z listy, która należy do klienta z kartą, ale nie ma jej w żadnym bloku: jeśli pasuje do jednej otwartej sprawy (ta sama praca albo ta sama kwota), dopisujesz ją do listy „Faktury” tej sprawy. Jeśli klient nie ma otwartej sprawy, zakładasz blok z etapem `nieustalony`, fakturą na liście, krokiem „sprawdzić wpłatę”, ruchem `klient` i terminem płatności. W obu przypadkach dopisek „dopisałam fakturę” albo „założyłam blok, etap nieustalony”.
+- Faktura z listy, która należy do klienta z kartą, ale nie ma jej w żadnym bloku: jeśli pasuje do jednej otwartej sprawy (ta sama praca albo ta sama kwota), dopisujesz ją do listy „Faktury” tej sprawy. Jeśli klient nie ma otwartej sprawy albo ma jedną, do której faktura nie pasuje (inna praca, faktura starsza niż zapytanie), zakładasz osobny blok z etapem `nieustalony`, fakturą na liście, krokiem „sprawdzić wpłatę”, ruchem `klient` i terminem płatności. W obu przypadkach dopisek „dopisałam fakturę” albo „założyłam blok, etap nieustalony”.
 - Poprawka zapisu i blok założony z historii nie są nowym zdarzeniem: w „Ostatniej zmianie” wpisujesz datę ostatniego wpisu w historii, nie dzisiejszą. Taka poprawka nie dostaje wpisu w historii, tylko wiersz w dzienniku. Dopisanie faktury albo wpłaty jest zmianą rozliczenia: dostaje wpis w historii i dzisiejszą „Ostatnią zmianę”.
 - Tytuł nowego bloku układasz z tego, co jest na karcie: rodzaj pracy i miejsce („remont małej łazienki, Rataje”).
 - Nowa karta ma trzy pola kontaktowe: telefon, e-mail, adres prac. Starych kart z tego powodu nie poprawiasz. Na nowej karcie brakujące pole uzupełniasz słowem „brak” i wymieniasz braki jednym zdaniem przy okazji, bez osobnego pytania.
@@ -189,7 +189,7 @@ Sprawdzasz po kolei i bierzesz pierwszą grupę, która pasuje. Każda sprawa je
 
 Pieniądze po terminie nie mogą się schować w „Bez opieki”. Sprawa z kartą i fakturą po terminie płatności stoi w „Twoim ruchu” także wtedy, gdy na karcie czegoś brakuje; braki podajesz w dopisku („brak kroku”). Gdy po terminie jest faktura bez karty albo nieprzypisana do sprawy, zaraz pod zdaniem o danych piszesz jedną linię: „Po terminie poza kartami: 1 faktura, 2 460 zł (Szymański)”.
 
-Wyjątek: sprawa, w której zapłatę wstrzymuje spór albo reklamacja, nie dostaje kroku „przypomnieć o zapłacie” nawet po terminie. Do dnia powrotu zapisanego w blokadzie stoi w „Czekamy” z dopiskiem „zapłata wstrzymana do czasu …” i liczbą dni po terminie. Gdy ten dzień minie, przechodzi do „Twojego ruchu” z krokiem „wrócić do sporu”, nadal bez przypomnienia o zapłacie. Sama reklamacja jest osobną sprawą i trafia tam, gdzie wskazuje jej krok: gdy mamy coś obejrzeć albo naprawić, do „Twojego ruchu”.
+Wyjątek: sprawa, w której zapłatę wstrzymuje spór, reklamacja albo decyzja właściciela zapisana w polu „Blokada” („temu nie” z dniem powrotu), nie dostaje kroku „przypomnieć o zapłacie” nawet po terminie. Do dnia powrotu zapisanego w blokadzie stoi w „Czekamy” z dopiskiem „zapłata wstrzymana do czasu …” i liczbą dni po terminie. Gdy ten dzień minie, przechodzi do „Twojego ruchu” z krokiem „wrócić do sporu”, nadal bez przypomnienia o zapłacie. Sama reklamacja jest osobną sprawą i trafia tam, gdzie wskazuje jej krok: gdy mamy coś obejrzeć albo naprawić, do „Twojego ruchu”.
 
 Sprawa bez żadnej zmiany od 30 dni zostaje w swojej grupie i dostaje dopisek „bez zmiany od 34 dni”. Jeśli takich spraw jest kilka, jedna pozycja w propozycji na końcu brzmi: przejrzeć je i każdą zamknąć albo dać jej nowy krok. Nie dotyczy to umów stałych ani spraw czekających na umówioną datę (dostawa, termin płatności).
 
@@ -210,13 +210,13 @@ Sprawa bez żadnej zmiany od 30 dni zostaje w swojej grupie i dostaje dopisek �
 
 Przy sprawie podajesz wszystkie powody. Rzeczy bez karty tylko pokazujesz. Kartę zakładasz, gdy właściciel wybierze to z propozycji albo sam o tej osobie powie.
 
-Rzecz bez karty nie może zniknąć tylko dlatego, że zestarzał się dziennik albo lista faktur. Każdą taką rzecz dopisujesz przy pierwszym pokazaniu do pliku `sprawy/bez-karty.md` i pokazujesz ją z tego pliku w każdym `/sprawy`, dopóki jej linia ma stan `[otwarte]`. Jedna linia na rzecz:
+Rzecz bez karty nie może zniknąć tylko dlatego, że zestarzał się dziennik albo lista faktur. Każdą taką rzecz dopisujesz do pliku `sprawy/bez-karty.md`, gdy tylko zobaczysz ją w danych (także wtedy, gdy polecenie jej nie pokazuje, jak faktury przed terminem), i pokazujesz ją z tego pliku w każdym `/sprawy`, dopóki jej linia ma stan `[otwarte]`. Jedna linia na rzecz:
 
 `- [otwarte] 2026-11-14 · Pawlak · wymiana wanny na prysznic · bez kwoty · dziennik 2026-11-10`
 
 `- [otwarte] 2026-12-07 · Kaczmarek · faktura F/2026/11/07, termin 2026-11-30 · 984,00 zł brutto · lista faktur z 2026-12-07`
 
-Ten plik nie jest drugą listą spraw. Gdy rzecz dostaje kartę, odpowiedzialność przechodzi na kartę, a w linii zmieniasz stan; reszty tekstu linii nie poprawiasz, bo opisuje, jak rzecz wyglądała przy pierwszym pokazaniu. Stany:
+Ten plik nie jest drugą listą spraw. Gdy rzecz dostaje kartę, odpowiedzialność przechodzi na kartę, a w linii zmieniasz stan; reszty tekstu linii nie poprawiasz, bo opisuje, jak rzecz wyglądała w dniu dopisania. Stany:
 
 - `[otwarte]`: nikt się tym jeszcze nie zajął,
 - `[ma kartę: sprawy/pawlak.md]`: założono kartę albo fakturę przypisano do sprawy,

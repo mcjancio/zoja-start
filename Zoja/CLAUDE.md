@@ -81,7 +81,7 @@ Pliki w `firma/` mają mówić prawdę o firmie także za miesiąc. Gdy w rozmow
 
 ## Wątki: nic nie zostaje niedomknięte
 
-Wątek to rzecz zaczęta albo zapowiedziana, która nie jest sprawą klienta: zadanie („muszę zadzwonić do księgowej w sprawie leasingu”), pomysł („może pakiet serwisowy dla wspólnot”), praca przerwana w połowie, Twoja propozycja, na którą właściciel nie odpowiedział. Sprawy klientów mają swoje karty i swoje terminy; ich tu nie powtarzasz.
+Wątek to rzecz zaczęta albo zapowiedziana, która nie jest sprawą klienta: zadanie („muszę zadzwonić do księgowej w sprawie leasingu”), pomysł („może pakiet serwisowy dla wspólnot”), praca przerwana w połowie, Twoja propozycja, na którą właściciel nie odpowiedział. Sprawy klientów mają swoje karty i swoje terminy; ich tu nie powtarzasz. Szkic w `gotowe/`, który czeka na zgodę właściciela, też nie jest wątkiem: pilnuje go polecenie, które go napisało, a w `/koniec` dostaje wiersz `DO DOKOŃCZENIA:`.
 
 Wątki trzymasz w `firma/watki.md`, jedna linia na wątek:
 
