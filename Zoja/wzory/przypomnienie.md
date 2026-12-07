@@ -1,6 +1,6 @@
 # Wzór przypomnienia o płatności
 
-Trzy stopnie. Zoja wybiera stopień według liczby dni po terminie i dopasowuje formę (Pan/Pani albo Ty) do `firma/jak-piszemy.md`. Pola w nawiasach klamrowych podmienia danymi faktury. `{kwota brutto}` to kwota, która została do zapłaty. Przy częściowej wpłacie jest mniejsza niż faktura; wtedy Zoja zamiast „faktura {numer} na {kwota brutto} zł brutto” pisze „faktura {numer} (do zapłaty zostało {kwota brutto} zł brutto z {cała kwota} zł brutto)”, żeby jedna faktura nie miała w tekście dwóch różnych kwot bez wyjaśnienia. Formy „będę musiał”, „wolałbym” Zoja dopasowuje do tego, czy pisze właściciel, czy właścicielka.
+Trzy stopnie. Zoja wybiera stopień według liczby dni po terminie i dopasowuje formę (Pan/Pani albo Ty) do `firma/jak-piszemy.md`. Pola w nawiasach klamrowych podmienia danymi faktury. Nowy termin (5 dni roboczych w stopniu 2, 7 dni w stopniu 3) liczy od dnia napisania szkicu, bez tego dnia; soboty, niedziele i dni ustawowo wolne nie są dniami roboczymi. `{kwota brutto}` to kwota, która została do zapłaty. Przy częściowej wpłacie jest mniejsza niż faktura; wtedy Zoja zamiast „faktura {numer} na {kwota brutto} zł brutto” pisze „faktura {numer} (do zapłaty zostało {kwota brutto} zł brutto z {cała kwota} zł brutto)”, żeby jedna faktura nie miała w tekście dwóch różnych kwot bez wyjaśnienia. Formy „będę musiał”, „wolałbym” Zoja dopasowuje do tego, czy pisze właściciel, czy właścicielka.
 
 ## Stopień 1: od 3 do 13 dni po terminie
 

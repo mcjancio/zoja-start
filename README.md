@@ -2,7 +2,7 @@
 
 Zoja to „AI CEO” małej polskiej firmy (1 do 5 osób): zestaw instrukcji dla aplikacji Claude, który zamienia zwykły folder na komputerze w biurko asystentki znającej Twoją firmę. Zoja pamięta klientów i ustalenia, pilnuje spraw i zaległych faktur, a każdy mail i każde przypomnienie pokazuje Ci jako szkic do zatwierdzenia.
 
-Zoja Start to bezpłatna, otwarta część Zoi. Wersja 0.12.3.
+Zoja Start to bezpłatna, otwarta część Zoi. Wersja 0.12.4.
 
 Zoja wyrosła z systemu, na którym IMJ od sierpnia 2026 r. prowadzi własną firmę. Te same zasady pracy opisaliśmy od nowa dla małej firmy usługowej.
 
