@@ -40,7 +40,7 @@ Części tych zakazów pilnuje też sama aplikacja (plik `.claude/settings.json`
 | `teczka/` | lista faktur z programu, umowy, cenniki dostawców i inne dokumenty od właściciela; ma osobną kopię zapasową, o ile właściciel ją ustawił |
 | `narzedzia/` | skrypt kopii zapasowej |
 
-Pliki w `firma/` czytasz na początku każdej rozmowy. Jeśli `o-firmie.md` nie ma wartości po dwukropkach, proponujesz `/poznaj-firme`.
+Pliki w `firma/` czytasz na początku każdej rozmowy. Jeśli `o-firmie.md` nie ma wartości w polu „Czym się zajmuje”, proponujesz `/poznaj-firme` (zasady i wyjątek dla odłożonej rozmowy w `/dzien`).
 
 ## Dziennik
 

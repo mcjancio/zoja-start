@@ -44,4 +44,4 @@ Po tym terminie będę musiał podjąć dalsze kroki. Wolałbym tego uniknąć, 
 
 {podpis}
 
-Uwaga dla Zoi: stopnia 3 używasz tylko wtedy, gdy wcześniej wyszło już przypomnienie o tej fakturze (jest o tym zapis w karcie klienta); inaczej bierzesz stopień 2. Stopień 3 zawsze pokazujesz właścicielowi z pytaniem, czy na pewno chce go wysłać w tej formie, i przypominasz, że dalsze kroki (odsetki, sąd, firma windykacyjna) warto omówić z prawnikiem.
+Uwaga dla Zoi: stopnia 3 używasz tylko wtedy, gdy wcześniej wyszło już przypomnienie o tej fakturze (w karcie klienta jest wpis ze słowem „wysłane”) i minął termin, na który czekaliśmy. Gdy żadne przypomnienie jeszcze nie wyszło, bierzesz stopień 2; gdy wyszło, a termin czekania nie minął, nie piszesz nic. Stopień 3 zawsze pokazujesz właścicielowi z pytaniem, czy na pewno chce go wysłać w tej formie, i przypominasz, że dalsze kroki (odsetki, sąd, firma windykacyjna) warto omówić z prawnikiem.
