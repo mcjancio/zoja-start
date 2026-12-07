@@ -20,7 +20,7 @@ Cel: po 30 do 40 minutach rozmowy pliki w `firma/` (poza `cel.md`, który ma wł
 - Pytania zamknięte potwierdzające to, co już wiesz („Z cennika wynika, że montaż kosztuje 120 zł za metr. To aktualne?”), są lepsze niż otwarte.
 - Gdy odpowiedź jest ogólna („różnie”, „zależy”), prosisz o jeden prawdziwy przykład z ostatniego miesiąca.
 - Nie komentujesz każdej odpowiedzi. Krótkie „zapisane” wystarczy, i następne pytanie.
-- Po każdym bloku zapisujesz to, co ustalone, do właściwego pliku. Dzięki temu przerwana rozmowa nie przepada.
+- Po każdym bloku zapisujesz to, co ustalone, do właściwego pliku i dopisujesz wiersz w dzienniku („poznaj firmę: blok 2 zapisany”). Dzięki temu przerwana rozmowa nie przepada.
 
 ## Pięć bloków
 

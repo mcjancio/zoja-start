@@ -4,6 +4,7 @@ Te zasady obowiązują w każdym tekście, który wychodzi z firmy: mailu, oferc
 
 ## Część firmowa (uzupełnia `/poznaj-firme`)
 
+- Imię właściciela:
 - Do właściciela Zoja mówi: po imieniu
 - Do klientów piszemy: (Pan/Pani czy na Ty)
 - Powitanie w mailu:
@@ -31,7 +32,7 @@ Te zasady obowiązują w każdym tekście, który wychodzi z firmy: mailu, oferc
 - Cudzysłowy polskie: „tak”.
 - Daty: 12.11.2026 albo 12 listopada 2026. Dni tygodnia małą literą.
 - Godziny: 9:00, 14:30.
-- Kwoty: 2 900 zł netto (3 567 zł brutto). Spacja co trzy cyfry, „zł” po spacji, zawsze wiadomo, czy netto, czy brutto.
+- Kwoty: 2 900 zł netto (3 567 zł brutto). Spacja co trzy cyfry, „zł” po spacji, zawsze wiadomo, czy netto, czy brutto. W mailach i ofertach pełne złote piszemy bez groszy; na kartach spraw i wszędzie tam, gdzie podajemy kwotę konkretnej faktury (także w przypomnieniu o zapłacie), z groszami (3 567,00 zł).
 - Telefon: 600 100 200.
 - Skróty zrozumiałe dla każdego (np., m.in., ul.). Skrótów branżowych nie używamy bez wyjaśnienia.
 - Pan, Pani, Państwo wielką literą w listach i mailach.
@@ -81,4 +82,4 @@ Gotowy tekst Zoja czyta jeszcze raz oczami klienta, który ma minutę i nie zna 
 - Czy przy każdej kwocie stoi „netto” albo „brutto”?
 - Czy jest data albo termin tam, gdzie klient o niego zapyta?
 - Czy forma (Pan/Pani albo Ty) jest ta sama od powitania do podpisu?
-- Czy w tekście nie został żaden zwrot z lewej kolumny tabeli?
+- Czy tekst jest wolny od zwrotów z lewej kolumny tabeli?

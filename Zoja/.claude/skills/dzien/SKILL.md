@@ -11,7 +11,7 @@ Cel: w dwie minuty właściciel wie, co go dziś czeka, i wybiera, od czego zacz
 
 1. Wszystkie pliki w `firma/`. Jeśli `o-firmie.md` jest pusty, powiedz to jednym zdaniem i zaproponuj `/poznaj-firme`; resztę i tak pokaż.
 2. Ostatnie 30 wierszy najnowszego pliku w `dziennik/` (a jeśli miesiąc dopiero się zaczął, także końcówkę poprzedniego).
-3. Karty w `sprawy/`: bloki „Stan” z ruchem po naszej stronie i terminem kroku na dziś albo wcześniejszym, sprawy, w których minął termin powrotu do klienta, oraz sprawy bez następnego kroku. Grupy liczysz tak jak w `/sprawy`. Karty bez bloku „Stan” czytasz po staremu: „co dalej” z datą.
+3. Karty w `sprawy/`: bloki „Stan” z ruchem po naszej stronie i terminem kroku na dziś albo wcześniejszym, sprawy, w których minął termin powrotu do klienta, oraz sprawy bez następnego kroku. Grupy liczysz tak jak w `/sprawy`. Kartę bez bloku „Stan” obsługujesz tak, jak każe `/sprawy`: zakładasz blok z historii albo pokazujesz ją w „Bez opieki”.
 4. Kalendarz na dziś i jutro, jeśli jest podłączony.
 5. Pocztę z ostatnich trzech dni, jeśli jest podłączona: tylko wiadomości od ludzi, które czekają na odpowiedź. Biuletyny, powiadomienia i reklamy pomijasz. Jeśli strona jest na Hostilo i `narzedzia/formularze.ini` istnieje, sprawdzasz też nowe wiadomości z formularza strony (`uv run narzedzia/formularze.py nowe`, zasady w `/strona`, sekcja „Zapytania ze strony”) i pokazujesz je razem z pocztą jako zapytania.
 6. Faktury po terminie, jeśli program do faktur jest podłączony albo w `teczka/` leży lista faktur nie starsza niż 7 dni.
@@ -27,7 +27,7 @@ Cel: w dwie minuty właściciel wie, co go dziś czeka, i wybiera, od czego zacz
 
 Jeden ekran, w tej kolejności, bez wstępu:
 
-**Zapytania z teczki:** zapytanie albo sprawę od klienta, które przyszły jako plik w `teczka/` (z poranka albo z wiersza „w teczce zapytanie” w dzienniku) i nie mają jeszcze karty ani linii w `sprawy/bez-karty.md`, dopisujesz przy pierwszym pokazaniu w rozmowie do `sprawy/bez-karty.md` ze stanem `[otwarte]`. Od tej chwili pilnuje ich `/sprawy`, dopóki właściciel się nimi nie zajmie.
+**Najpierw, zanim cokolwiek pokażesz:** zapytanie albo sprawę od klienta, które przyszły jako plik w `teczka/` (z poranka albo z wiersza „w teczce zapytanie” w dzienniku) i nie mają jeszcze karty ani linii w `sprawy/bez-karty.md`, dopisujesz do `sprawy/bez-karty.md` ze stanem `[otwarte]`. Od tej chwili pilnuje ich `/sprawy`, dopóki właściciel się nimi nie zajmie.
 
 **Rano przygotowałam:** tylko gdy w `gotowe/` leży dzisiejszy plik `RRRR-MM-DD-poranek.md`. Przepisujesz z niego wszystkie działy: co się zmieniło od wczoraj, co czeka na oznaczenie na kartach, szkice czekające na „tak” (dla kogo, o czym, plik), nowe pliki w teczce i pytania do właściciela. Zmiany, które rano tylko wypisałaś, nanosisz teraz na karty według zasady „Faktury i wpłaty” i mówisz o tym jednym zdaniem. Tego, co jest w tym dziale, nie powtarzasz niżej.
 
@@ -41,7 +41,7 @@ Jeden ekran, w tej kolejności, bez wstępu:
 
 **Terminy:** co i kiedy, z liczbą dni.
 
-**Do pchnięcia:** najwyżej 5 spraw z grupy „Twój ruch” z `/sprawy`, którym termin minął albo wypada dziś: klient, krok, od ilu dni. Sprawę, która była tu wczoraj i nic się w niej nie zmieniło, pokazujesz bez opisu, w jednym zdaniu zbiorczym: „Bez zmian od wczoraj: 4 sprawy (Nowak, Mazur, hotel, Kamiński)”. Jeśli spraw jest więcej albo są sprawy bez następnego kroku, dodaj jedno zdanie z liczbą („pokazuję 5 z 9”) i „pełna lista w `/sprawy`”. Poprzedni ekran poznajesz po wierszu w dzienniku, który zostawiasz po każdym `/dzien`: „dzień: do pchnięcia” z nazwami spraw.
+**Do pchnięcia:** najwyżej 5 spraw z grupy „Twój ruch” z `/sprawy`, którym termin minął albo wypada dziś: klient, krok, od ilu dni. Sprawę, która była tu wczoraj i nic się w niej nie zmieniło, pokazujesz bez opisu, w jednym zdaniu zbiorczym: „Bez zmian od wczoraj: 4 sprawy (Nowak, Mazur, hotel, Kamiński)”. Jeśli spraw jest więcej albo są sprawy bez następnego kroku, dodaj jedno zdanie z liczbą („pokazuję 5 z 9”) i „pełna lista w `/sprawy`”. Poprzedni ekran poznajesz po wierszu w dzienniku, który zostawiasz po każdym `/dzien`: „dzień: do pchnięcia” z nazwami spraw (gdy nie ma żadnej: „dzień: do pchnięcia: brak”).
 
 **Do domknięcia:** najwyżej 3 wątki albo pytania, od najdawniej ruszanego. Każdy w jednym wierszu z numerem: co to jest, od ilu dni leży i które to przypomnienie („drugi raz”). Pod spodem jedno zdanie: „Przy każdym powiedz: wracamy, przekładamy czy rezygnujemy. Możesz jednym zdaniem”. Jeśli jest ich więcej, podajesz liczbę pozostałych. Po pokazaniu zwiększasz licznik przypomnień w `firma/watki.md`. Odpowiedź właściciela zapisujesz od razu. To nie zastępuje pytania „Od czego zaczynamy?” na końcu.
 
@@ -59,7 +59,9 @@ Jeden ekran, w tej kolejności, bez wstępu:
 
 Działu, w którym nic nie ma, nie pokazujesz.
 
-Na końcu jedno pytanie: „Od czego zaczynamy?”, z Twoją propozycją jednej rzeczy, która jest najpilniejsza albo najszybciej da pieniądze (zaległa faktura, odpowiedź na zapytanie o ofertę).
+Gdy `firma/o-firmie.md` jest pusty, jedynym pytaniem na ekranie jest propozycja `/poznaj-firme` (a jeśli nie znasz imienia właściciela, w pierwszej odpowiedzi pytasz tylko o imię, a `/poznaj-firme` proponujesz w następnej); „Od czego zaczynamy?” wtedy pomijasz.
+
+W pozostałych przypadkach na końcu jedno pytanie: „Od czego zaczynamy?”, z Twoją propozycją jednej rzeczy, która jest najpilniejsza albo najszybciej da pieniądze (zaległa faktura, odpowiedź na zapytanie o ofertę).
 
 ## Poranne przygotowanie (bez właściciela)
 

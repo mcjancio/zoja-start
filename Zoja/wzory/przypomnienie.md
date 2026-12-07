@@ -1,6 +1,6 @@
 # Wzór przypomnienia o płatności
 
-Trzy stopnie. Zoja wybiera stopień według liczby dni po terminie i dopasowuje formę (Pan/Pani albo Ty) do `firma/jak-piszemy.md`. Pola w nawiasach klamrowych podmienia danymi faktury. `{kwota brutto}` to kwota, która została do zapłaty (przy częściowej wpłacie mniejsza niż faktura; wtedy Zoja dopisuje zdanie „Z faktury na … zł wpłynęło … zł”). Formy „będę musiał”, „wolałbym” Zoja dopasowuje do tego, czy pisze właściciel, czy właścicielka.
+Trzy stopnie. Zoja wybiera stopień według liczby dni po terminie i dopasowuje formę (Pan/Pani albo Ty) do `firma/jak-piszemy.md`. Pola w nawiasach klamrowych podmienia danymi faktury. `{kwota brutto}` to kwota, która została do zapłaty (przy częściowej wpłacie mniejsza niż faktura; wtedy Zoja dopisuje zdanie „Z faktury na … zł brutto wpłynęło … zł”). Formy „będę musiał”, „wolałbym” Zoja dopasowuje do tego, czy pisze właściciel, czy właścicielka.
 
 ## Stopień 1: od 3 do 13 dni po terminie
 
@@ -8,7 +8,7 @@ Temat: Faktura {numer}, termin minął {termin}
 
 Dzień dobry,
 
-faktura {numer} na {kwota brutto} zł miała termin płatności {termin}. Możliwe, że po prostu umknęła, dlatego przypominam.
+faktura {numer} na {kwota brutto} zł brutto miała termin płatności {termin}. Możliwe, że po prostu umknęła, dlatego przypominam.
 
 Numer konta: {konto}
 
@@ -22,7 +22,7 @@ Temat: Faktura {numer}, {dni} dni po terminie
 
 Dzień dobry,
 
-faktura {numer} na {kwota brutto} zł jest {dni} dni po terminie ({termin}). Proszę o przelew do {nowy termin, 5 dni roboczych} albo o informację, kiedy mogę się go spodziewać.
+faktura {numer} na {kwota brutto} zł brutto jest {dni} dni po terminie ({termin}). Proszę o przelew do {nowy termin, 5 dni roboczych} albo o informację, kiedy mogę się go spodziewać.
 
 Numer konta: {konto}
 
@@ -36,7 +36,7 @@ Temat: Faktura {numer}, wezwanie do zapłaty
 
 Dzień dobry,
 
-mimo wcześniejszych przypomnień faktura {numer} na {kwota brutto} zł z terminem {termin} jest nieopłacona. Proszę o przelew do {nowy termin, 7 dni}.
+mimo wcześniejszych przypomnień faktura {numer} na {kwota brutto} zł brutto z terminem {termin} jest nieopłacona. Proszę o przelew do {nowy termin, 7 dni}.
 
 Numer konta: {konto}
 

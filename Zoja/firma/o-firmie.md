@@ -3,6 +3,7 @@
 Ten plik wypełnia polecenie `/poznaj-firme`. Można go też poprawiać ręcznie.
 
 - Nazwa i forma prawna:
+- Właściciel (imię i nazwisko):
 - NIP:
 - Adres:
 - Telefon i e-mail firmy:
