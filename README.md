@@ -2,7 +2,7 @@
 
 Zoja to „AI CEO” małej polskiej firmy (1 do 5 osób): zestaw instrukcji dla aplikacji Claude, który zamienia zwykły folder na komputerze w biurko asystentki znającej Twoją firmę. Zoja pamięta klientów i ustalenia, pilnuje spraw i zaległych faktur, a każdy mail i każde przypomnienie pokazuje Ci jako szkic do zatwierdzenia.
 
-Zoja Start to bezpłatna, otwarta część Zoi. Wersja 0.14.0.
+Zoja Start to bezpłatna, otwarta część Zoi. Wersja 0.19.4.
 
 Zoja wyrosła z systemu, na którym IMJ od sierpnia 2026 r. prowadzi własną firmę. Te same zasady pracy opisaliśmy od nowa dla małej firmy usługowej.
 
@@ -39,7 +39,15 @@ Pobierz to repozytorium jako ZIP, rozpakuj i postępuj według [INSTALACJA.md](I
 
 ## Czego tu nie ma
 
-Zoja Start powstaje automatycznie z pełnej paczki, którą IMJ wdraża u klientów. W pełnej wersji są dodatkowo: oferty i wyceny, prognoza pieniędzy na 13 tygodni, cel firmy i cotygodniowy przegląd liczb, kampanie, stałe treści (posty, newsletter, wpisy na blog jako szkice w WordPressie), prowadzenie strony firmy, większe decyzje z wariantami, zespół agentów, narzędzia do poczty na własnym hostingu i do formularza strony, wariant dla aplikacji ChatGPT, ustawienie pod konkretną firmę i opieka.
+Zoja Start powstaje automatycznie z pełnej paczki, którą IMJ wdraża u klientów. Pełna wersja ma 36 poleceń. Oprócz pięciu z wersji Start są w niej:
+
+- klienci: oferty i wyceny, przygotowanie do spotkania, skrzynka ze szkicami odpowiedzi, prośby o opinie, powroty dawnych klientów, polecenia od klientów,
+- pieniądze: prognoza na 13 tygodni, stałe koszty i odnowienia, przegląd cen, czytanie umowy przed podpisem, większe decyzje z wariantami,
+- marketing: kampanie, sprzedaż z datą, stałe treści (posty, newsletter, wpisy na blog jako szkice w WordPressie), serie maili, materiał za adres mailowy, prowadzenie i test strony firmy,
+- liczby: cel firmy i cotygodniowy przegląd, analiza sprzedaży, mediów społecznościowych, reklam i rynku,
+- firma: instrukcje dla pracowników, zatrudnienie pracownika, własne umiejętności firmy, zespół agentów, cykliczne pilnowanie zadań, notatki między rozmowami.
+
+Do tego narzędzia do poczty na własnym hostingu i do formularza strony, wariant dla aplikacji ChatGPT, ustawienie pod konkretną firmę i opieka.
 
 Instrukcje pięciu poleceń są wspólne z pełną wersją, więc miejscami wspominają o tych częściach. Plik `Zoja/CLAUDE.md` mówi Zoi, żeby takie kroki pomijała.
 

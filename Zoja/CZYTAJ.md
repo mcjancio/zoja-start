@@ -54,7 +54,15 @@ Zoja Start jest bezpłatna. Działa na Claude, programie firmy Anthropic: abonam
 
 ## Czego w wersji Start nie ma
 
-Pełna Zoja, którą IMJ wdraża u klienta, ma do tego: oferty i wyceny, prognozę pieniędzy na 13 tygodni, cel firmy z cotygodniowym przeglądem liczb, kampanie, stałe treści (posty, newsletter, blog na WordPressie), prowadzenie strony firmy, większe decyzje z wariantami, zespół pomocników, połączenie z pocztą na własnym hostingu i z formularzem strony, ustawienie pod Twoją firmę na wspólnym spotkaniu oraz opiekę. Opis: sposobnastrone.pl/zoja.
+Pełna Zoja, którą IMJ wdraża u klienta, ma 36 poleceń. Oprócz pięciu z wersji Start są to:
+
+- **klienci:** oferty i wyceny, przygotowanie do spotkania i notatka po nim, skrzynka ze szkicami odpowiedzi, prośby o opinie, klienci, którzy dawno nie kupili, polecenia od klientów,
+- **pieniądze:** prognoza na 13 tygodni, stałe koszty i odnowienia, przegląd cen, czytanie umowy przed podpisem, większe decyzje z wariantami,
+- **marketing:** kampanie, sprzedaż z datą, stałe treści (posty, newsletter, blog na WordPressie), serie maili, materiał za adres mailowy, prowadzenie i test strony firmy,
+- **liczby:** cel firmy z cotygodniowym przeglądem, analiza sprzedaży, mediów społecznościowych, reklam i rynku,
+- **firma:** instrukcje dla pracowników, zatrudnienie pracownika, własne umiejętności firmy, zespół pomocników, cykliczne pilnowanie zadań, notatki między rozmowami.
+
+Do tego połączenie z pocztą na własnym hostingu i z formularzem strony, ustawienie pod Twoją firmę na wspólnym spotkaniu oraz opieka. Opis: sposobnastrone.pl/zoja.
 
 ## Gdy coś nie działa
 

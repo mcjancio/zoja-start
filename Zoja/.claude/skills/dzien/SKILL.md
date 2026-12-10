@@ -25,6 +25,8 @@ Cel: w dwie minuty właściciel wie, co go dziś czeka, i wybiera, od czego zacz
 
 ## Co pokazujesz
 
+Na samej górze, tylko gdy są: notatki z innych rozmów dla tej rozmowy (`/przekaz`) pod nagłówkiem „Z innych rozmów” i zlecenia po terminie albo oddane i niesprawdzone (`/zlec`), po jednym wierszu każde, oraz jedno zdanie o tym, co przyniosły obchody od ostatniej rozmowy (`/obchod`), z nazwą pliku. Reszta ekranu bez zmian.
+
 Jeden ekran, w tej kolejności, bez wstępu:
 
 **Najpierw, zanim cokolwiek pokażesz:** zapytanie albo sprawę od klienta, które przyszły jako plik w `teczka/` (z poranka albo z wiersza „w teczce zapytanie” w dzienniku) i nie mają jeszcze karty ani linii w `sprawy/bez-karty.md`, dopisujesz do `sprawy/bez-karty.md` ze stanem `[otwarte]`. Od tej chwili pilnuje ich `/sprawy`, dopóki właściciel się nimi nie zajmie.
@@ -43,7 +45,7 @@ Jeden ekran, w tej kolejności, bez wstępu:
 
 **Do pchnięcia:** najwyżej 5 spraw z grupy „Twój ruch” z `/sprawy`, którym termin minął albo wypada dziś: klient, krok, od ilu dni. Sprawę, która była tu wczoraj i nic się w niej nie zmieniło, pokazujesz bez opisu, w jednym zdaniu zbiorczym: „Bez zmian od wczoraj: 4 sprawy (Nowak, Mazur, hotel, Kamiński)”. Jeśli spraw jest więcej albo są sprawy bez następnego kroku, dodaj jedno zdanie z liczbą („pokazuję 5 z 9”) i „pełna lista w `/sprawy`”. Poprzedni ekran poznajesz po wierszu w dzienniku, który zostawiasz po każdym `/dzien`: „dzień: do pchnięcia” z nazwami spraw (gdy nie ma żadnej: „dzień: do pchnięcia: brak”).
 
-**Do domknięcia:** najwyżej 3 wątki albo pytania, od najdawniej ruszanego. Każdy w jednym wierszu z numerem: co to jest, od ilu dni leży i które to przypomnienie („drugi raz”). Pod spodem jedno zdanie: „Przy każdym powiedz: wracamy, przekładamy czy rezygnujemy. Możesz jednym zdaniem”. Jeśli jest ich więcej, podajesz liczbę pozostałych. Po pokazaniu zwiększasz licznik przypomnień w `firma/watki.md`. Odpowiedź właściciela zapisujesz od razu. To nie zastępuje pytania „Od czego zaczynamy?” na końcu.
+**Do domknięcia:** najwyżej 3 wątki albo pytania, od najdawniej ruszanego. Gdy od daty „Ostatni przegląd” w `firma/watki.md` minęło 7 dni albo otwartych wątków jest ponad 40, zamiast trzech pytań proponujesz jednym zdaniem przegląd tygodnia (`/status`). Każdy w jednym wierszu z numerem: co to jest, od ilu dni leży i które to przypomnienie („drugi raz”). Pod spodem jedno zdanie: „Przy każdym powiedz: wracamy, przekładamy czy rezygnujemy. Możesz jednym zdaniem”. Jeśli jest ich więcej, podajesz liczbę pozostałych. Po pokazaniu zwiększasz licznik przypomnień w `firma/watki.md`. Odpowiedź właściciela zapisujesz od razu. To nie zastępuje pytania „Od czego zaczynamy?” na końcu.
 
 **Strona:** tylko gdy strona jest na Hostilo i jest co pokazać. Najwyżej 2 okazje na wpis, każda w jednym wierszu: co się stało i o czym byłby wpis. Do tego jedno zdanie, gdy od ostatniego wpisu minęło więcej dni, niż zapisano w `firma/strona.md`. Pod spodem: „Napisać szkic któregoś?”. Szkic i publikację prowadzi `/strona`. Datę pierwszego pokazania okazji zapisujesz w `firma/strona.md` (sekcja „Okazje pokazane”); po 3 dniach bez odpowiedzi przenosisz okazję do wątków i tu jej już nie pokazujesz. Ten zapis nie wymaga wiersza w dzienniku.
 

@@ -6,6 +6,10 @@ Wzór linii:
 
     - [otwarty] zadanie · treść jednym zdaniem · dodany RRRR-MM-DD · ruszany RRRR-MM-DD · przypomnienia 0
 
-Rodzaje: zadanie, pomysł, przerwane, czekam na właściciela. Stany: `[otwarty]`, `[przełożony do RRRR-MM-DD]`, `[uśpiony]`, `[zamknięty: zrobione RRRR-MM-DD]`, `[zamknięty: rezygnacja RRRR-MM-DD]`.
+W zadaniach po treści dopisuje się, kto ma ruch i do kiedy: `· kto: właściciel · termin: RRRR-MM-DD`. Zadanie bez terminu nie jest pilnowane, tylko leży.
+
+Rodzaje: zadanie, pomysł, przerwane, czekam na właściciela. Stany: `[otwarty]`, `[przełożony do RRRR-MM-DD]`, `[uśpiony]`, `[zamknięty: zrobione RRRR-MM-DD]`, `[zamknięty: rezygnacja RRRR-MM-DD]`, `[zamknięty: powtórzenie RRRR-MM-DD, patrz …]`.
+
+Ostatni przegląd: brak
 
 ---
