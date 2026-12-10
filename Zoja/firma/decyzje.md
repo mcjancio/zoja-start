@@ -1,6 +1,6 @@
 # Decyzje
 
-Dziennik większych decyzji. Prowadzi go polecenie `/decyzja`. Najnowsze na górze, pod tym wzorem.
+Dziennik większych decyzji. Prowadzi go Zoja. Najnowsze na górze, pod tym wzorem.
 
 Wzór wpisu:
 

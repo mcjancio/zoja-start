@@ -1,6 +1,6 @@
 # Cel firmy
 
-Ten plik ustala i prowadzi polecenie `/wyniki`. Zoja wraca do niego w `/dzien` i `/kampania`. Jeden cel naraz.
+Cel firmy i jego mierniki. Zoja wraca do niego w `/dzien`. Jeden cel naraz.
 
 ## Cel
 
@@ -19,7 +19,7 @@ Od celu do codziennej pracy prowadzą trzy, najwyżej cztery liczby. Przykład d
 
 ## Pomiary tygodniowe
 
-Zoja dopisuje jeden wiersz w tygodniu, w poleceniu `/wyniki`. Liczby, której nie da się sprawdzić, nie wpisuje, tylko zostawia „brak”.
+Zoja dopisuje wiersz, gdy właściciel poda liczby. Liczby, której nie da się sprawdzić, nie wpisuje, tylko zostawia „brak”.
 
 | Tydzień (poniedziałek) | Miernik 1 | Miernik 2 | Miernik 3 | Miernik 4 | Uwagi |
 |---|---|---|---|---|---|
