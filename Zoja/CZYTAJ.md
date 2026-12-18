@@ -2,11 +2,11 @@
 
 Zoja to AI CEO Twojej firmy: pilnuje codziennej pracy, a Ty jesteś jej Radą Nadzorczą. Nie jest w pełni autonomiczna: niczego nie wysyła, nie płaci i nie usuwa bez Twojego „tak”. Jej biurkiem jest ten folder na Twoim komputerze: karty klientów, cennik i dziennik to zwykłe pliki, które możesz sam otworzyć i przeczytać.
 
-To jest wersja Start: bezpłatna i otwarta (licencja Apache 2.0). Ma pięć poleceń. Instalujesz ją sam według pliku `INSTALACJA.md`, który leży w pobranej paczce obok folderu Zoja.
+To jest wersja Start: bezpłatna i otwarta (licencja Apache 2.0). Ma pięć poleceń i kreator pierwszego uruchomienia. Instalujesz ją sam według pliku `INSTALACJA.md`, który leży w pobranej paczce obok folderu Zoja.
 
 ## Pierwsza rozmowa
 
-W aplikacji Claude wskaż folder Zoja i przywitaj się (`dzień dobry` wystarczy). Na początek Zoja poprosi o rozmowę o firmie (`/poznaj-firme`). Przez 30 do 40 minut pyta o usługi, ceny, klientów i o to, jak piszesz maile. Po każdej części Zoja zapisuje odpowiedzi, więc rozmowę da się podzielić na dwa wieczory.
+W aplikacji Claude wskaż folder Zoja i przywitaj się (`dzień dobry` wystarczy). Zoja zaproponuje kreator `/wdrozenie`: w około 25 minut przeprowadzi Cię przez kopię zapasową, pocztę, listę faktur i krótką rozmowę o firmie, a na końcu pokaże sprawy, które mogły uciec, i sumę faktur po terminie. Możesz przerwać w każdej chwili; następnym razem Zoja wróci do miejsca, w którym skończyliście. Pełną rozmowę o firmie (`/poznaj-firme`, 30 do 40 minut) da się dokończyć innego dnia.
 
 ## O co możesz ją poprosić
 
@@ -26,6 +26,7 @@ Zoja wie tylko to, co jej powiesz albo pokażesz w plikach. Listę faktur z prog
 
 | Polecenie | Co robi |
 |---|---|
+| `/wdrozenie` | kreator pierwszego uruchomienia: prowadzi krok po kroku i sam sprawdza, czy każdy krok działa |
 | `/poznaj-firme` | rozmowa o firmie, z której Zoja uczy się Twojej oferty, cen i sposobu pisania |
 | `/dzien` | pokazuje, co dziś czeka: sprawy, terminy, faktury po terminie |
 | `/sprawy` | wszystkie otwarte sprawy z klientami: co jest Twoim ruchem, na co czekasz, o czym zapomniano |

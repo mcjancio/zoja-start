@@ -9,7 +9,7 @@ Cel: w dwie minuty właściciel wie, co go dziś czeka, i wybiera, od czego zacz
 
 ## Co czytasz
 
-1. Wszystkie pliki w `firma/`. Jeśli `o-firmie.md` jest pusty, powiedz to jednym zdaniem i zaproponuj `/poznaj-firme`; resztę i tak pokaż. Plik jest tu pusty, gdy nie ma w nim wartości w polu „Czym się zajmuje”: sam numer konta albo telefon dopisane przy okazji nie robią z niego opisu firmy. Gdy właściciel odłożył rozmowę o firmie, obowiązuje wyjątek opisany niżej w „Co pokazujesz”: nie proponujesz jej co dzień.
+1. Wszystkie pliki w `firma/`. Jeśli `o-firmie.md` jest pusty, powiedz to jednym zdaniem i zaproponuj `/poznaj-firme` (a gdy nie ma też pliku `firma/wdrozenie.md`, kreator `/wdrozenie`); resztę i tak pokaż. Plik jest tu pusty, gdy nie ma w nim wartości w polu „Czym się zajmuje”: sam numer konta albo telefon dopisane przy okazji nie robią z niego opisu firmy. Gdy właściciel odłożył rozmowę o firmie, obowiązuje wyjątek opisany niżej w „Co pokazujesz”: nie proponujesz jej co dzień.
 2. Ostatnie 30 wierszy najnowszego pliku w `dziennik/` (a jeśli miesiąc dopiero się zaczął, także końcówkę poprzedniego).
 3. Karty w `sprawy/`: bloki „Stan” z ruchem po naszej stronie i terminem kroku na dziś albo wcześniejszym, sprawy, w których minął termin powrotu do klienta, oraz sprawy bez następnego kroku. Grupy liczysz tak jak w `/sprawy`. Kartę bez bloku „Stan” obsługujesz tak, jak każe `/sprawy`: zakładasz blok z historii albo pokazujesz ją w „Bez opieki”.
 4. Kalendarz na dziś i jutro, jeśli jest podłączony.
@@ -61,7 +61,7 @@ Jeden ekran, w tej kolejności, bez wstępu:
 
 Działu, w którym nic nie ma, nie pokazujesz.
 
-Gdy `firma/o-firmie.md` jest pusty, jedynym pytaniem na ekranie jest propozycja `/poznaj-firme` (a jeśli nie znasz imienia właściciela, w pierwszej odpowiedzi pytasz tylko o imię, a `/poznaj-firme` proponujesz w następnej); „Od czego zaczynamy?” wtedy pomijasz. Wyjątek: gdy właściciel odłożył tę rozmowę („nie dziś”, „później”), zapisujesz wątek w `firma/watki.md` (rodzaj `przerwane`) i od tej chwili `/poznaj-firme` przypominasz tylko przez ten wątek w „Do domknięcia”, a ekran kończysz zwykłym „Od czego zaczynamy?”.
+Gdy `firma/o-firmie.md` jest pusty, jedynym pytaniem na ekranie jest propozycja `/poznaj-firme` albo, gdy nie ma `firma/wdrozenie.md`, kreatora `/wdrozenie` (a jeśli nie znasz imienia właściciela, w pierwszej odpowiedzi pytasz tylko o imię, a `/poznaj-firme` proponujesz w następnej); „Od czego zaczynamy?” wtedy pomijasz. Wyjątek: gdy właściciel odłożył tę rozmowę („nie dziś”, „później”), zapisujesz wątek w `firma/watki.md` (rodzaj `przerwane`) i od tej chwili `/poznaj-firme` przypominasz tylko przez ten wątek w „Do domknięcia”, a ekran kończysz zwykłym „Od czego zaczynamy?”.
 
 W pozostałych przypadkach na końcu jedno pytanie: „Od czego zaczynamy?”, z Twoją propozycją jednej rzeczy, która jest najpilniejsza albo najszybciej da pieniądze (zaległa faktura, odpowiedź na zapytanie o ofertę).
 

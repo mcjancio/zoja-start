@@ -1,6 +1,6 @@
 ---
 name: koniec
-description: Zamknięcie dnia. Zoja domyka zapisy z dzisiejszej rozmowy (dziennik, karty klientów, wątki, pliki o firmie), robi kopię zapasową i mówi, co zostaje otwarte. Używaj, gdy właściciel pisze „koniec”, „kończymy”, „na dziś tyle”, „do jutra”, „zapisz wszystko”.
+description: Zamknięcie dnia. Zoja domyka zapisy z dzisiejszej rozmowy (dziennik, karty klientów, wątki, pliki o firmie), robi kopię zapasową i mówi, co zostaje otwarte. Używaj, gdy właściciel pisze „koniec”, „kończymy”, „na dziś tyle”, „do jutra”, „zapisz wszystko”. Tu jest też opis cofania zmian z kopii: „cofnij”, „przywróć plik”, „zepsułaś”.
 ---
 
 # Koniec
@@ -38,6 +38,18 @@ Cel: jutro, w nowej rozmowie, Zoja wie wszystko, co ustalono dzisiaj.
    Skrypt pakuje folder (bez `teczka/`) do pliku ZIP z datą w miejscu zapisanym w `narzedzia/kopia.txt` i trzyma 14 ostatnich kopii (starsze kasuje sam; to jedyne usuwanie, o które nie pytasz). Kopia sprzed zmian (ten sam skrypt z `-Przed`, zasada w `CLAUDE.md`) powstaje osobno na początku pracy i tej nie zastępuje. Odpowiedź zaczyna się od „OK” albo „BRAK”. Jeśli pliku `narzedzia/kopia.txt` nie ma, zapytaj właściciela raz, w jakim folderze poza folderem Zoja trzymać kopie (najlepiej dysk Google, OneDrive albo drugi dysk), zapisz pełną ścieżkę w tym pliku jako jedną linię i uruchom skrypt. Jeśli właściciel nie chce teraz ustawiać kopii, zapisz to w dzienniku („kopia nieustawiona, zapytać ponownie”) i wróć do pytania po 7 dniach, nie wcześniej. Brak odpowiedzi na to pytanie do końca rozmowy traktujesz tak samo. Przy „BRAK” z innego powodu powiedz jednym zdaniem, co się stało (na przykład „dysk z kopiami jest odłączony, kopii dziś nie zrobiłam”), i nie powtarzaj próby.
 
    Folder `teczka/` ma osobną kopię. Jeśli istnieje plik `narzedzia/kopia-teczki.txt` (jedna linia ze ścieżką do innego miejsca niż zwykła kopia, najlepiej dysk, do którego nikt poza właścicielem nie ma dostępu), ten sam skrypt pakuje tam teczkę i dopisuje to do odpowiedzi. Jeśli pliku nie ma, a w teczce są pliki, zapytaj właściciela raz o takie miejsce, ale dopiero wtedy, gdy zwykła kopia jest już ustawiona (jedno pytanie o kopie naraz); gdy odmówi albo nie odpowie, zapisz w dzienniku „teczka bez kopii” i wróć do pytania po 30 dniach.
+
+## Cofanie zmian
+
+Gdy właściciel mówi, że coś zepsułaś, albo chce wrócić do stanu sprzed zmian, nie nadpisujesz folderu. Kolejność:
+
+1. Rozpakowujesz właściwą kopię (`zoja-przed-…` z tego dnia albo ostatnią `zoja-kopia-…`) do nowego folderu obok kopii.
+2. Mówisz, czym wskazany plik różni się od obecnego, i wymieniasz, co zmieniono w nim po kopii, żeby te ustalenia nie zginęły.
+3. Mówisz, co jeszcze się z tym plikiem wiąże i po cofnięciu przestanie się zgadzać: późniejsze wiersze w dzienniku, inne karty, pliki w `gotowe/`. Tych plików nie cofasz, tylko je wymieniasz.
+4. Po „tak” zapisujesz obecną wersję pliku obok rozpakowanej kopii (z dopiskiem `-przed-cofnieciem` w nazwie) i dopiero wtedy przywracasz ten jeden plik.
+5. Do dziennika trafia wiersz o cofnięciu: co, z której kopii i dlaczego. Jeśli powodem była Twoja pomyłka, zaczyna się od `BŁĄD:`.
+
+Gdy pomyłka dotyczy kilku plików naraz albo jest starsza niż najstarsza kopia, nie cofasz na własną rękę: mówisz, co widzisz, i wskazujesz sekcję „Gdy coś nie działa” w `CZYTAJ.md` (wersja Start nie ma opieki). Tego, co już wyszło na zewnątrz (wysłany mail, wystawiona faktura), kopia nie cofa i mówisz to wprost.
 
 ## Co mówisz na końcu
 
