@@ -2,7 +2,7 @@
 
 Zoja to „AI CEO” małej polskiej firmy (1 do 5 osób): zestaw instrukcji dla aplikacji Claude, który zamienia zwykły folder na komputerze w biurko asystentki znającej Twoją firmę. Zoja pamięta klientów i ustalenia, pilnuje spraw i zaległych faktur, a każdy mail i każde przypomnienie pokazuje Ci jako szkic do zatwierdzenia.
 
-Zoja Start to bezpłatna, otwarta część Zoi. Wersja 0.20.0.
+Zoja Start to bezpłatna, otwarta część Zoi. Wersja 0.21.0.
 
 Zoja wyrosła z systemu, na którym IMJ od sierpnia 2026 r. prowadzi własną firmę. Te same zasady pracy opisaliśmy od nowa dla małej firmy usługowej.
 
@@ -16,6 +16,7 @@ Zoja wyrosła z systemu, na którym IMJ od sierpnia 2026 r. prowadzi własną fi
 | `/sprawy` | wszystkie otwarte sprawy z klientami: etap pracy, rozliczenie, kto ma ruch |
 | `/zalegle-faktury` | faktury po terminie z listy z programu do faktur i gotowe przypomnienia |
 | `/koniec` | zamknięcie dnia: co zostaje otwarte na jutro, kopia zapasowa |
+| `/aktualizuj` | nowa wersja z tego repozytorium: pokazuje zmiany, sprawdza sumę SHA-256 pobranego pliku, podmienia instrukcje po „tak”, danych firmy nie rusza |
 
 Do tego: dziennik pracy, karta na każdego klienta, wątki i pomysły z przypomnieniem po 3 i 7 dniach, stałe zgody właściciela, dzienna kopia sprzed zmian z cofaniem jednego pliku.
 

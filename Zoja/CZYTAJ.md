@@ -2,7 +2,7 @@
 
 Zoja to AI CEO Twojej firmy: pilnuje codziennej pracy, a Ty jesteś jej Radą Nadzorczą. Nie jest w pełni autonomiczna: niczego nie wysyła, nie płaci i nie usuwa bez Twojego „tak”. Jej biurkiem jest ten folder na Twoim komputerze: karty klientów, cennik i dziennik to zwykłe pliki, które możesz sam otworzyć i przeczytać.
 
-To jest wersja Start: bezpłatna i otwarta (licencja Apache 2.0). Ma pięć poleceń i kreator pierwszego uruchomienia. Instalujesz ją sam według pliku `INSTALACJA.md`, który leży w pobranej paczce obok folderu Zoja.
+To jest wersja Start: bezpłatna i otwarta (licencja Apache 2.0). Ma pięć poleceń, kreator pierwszego uruchomienia i polecenie aktualizacji. Instalujesz ją sam według pliku `INSTALACJA.md`, który leży w pobranej paczce obok folderu Zoja.
 
 ## Pierwsza rozmowa
 
@@ -32,6 +32,7 @@ Zoja wie tylko to, co jej powiesz albo pokażesz w plikach. Listę faktur z prog
 | `/sprawy` | wszystkie otwarte sprawy z klientami: co jest Twoim ruchem, na co czekasz, o czym zapomniano |
 | `/zalegle-faktury` | lista faktur po terminie i gotowe przypomnienia do wysłania przez Ciebie |
 | `/koniec` | zamyka dzień: mówi, co zostaje otwarte na jutro, i robi kopię zapasową |
+| `/aktualizuj` | nowa wersja Zoi Start: pokazuje, co się zmieni, sprawdza pobrany plik i po Twoim „tak” podmienia swoje instrukcje; dane firmy zostają |
 
 ## Czego Zoja nie zrobi bez Ciebie
 

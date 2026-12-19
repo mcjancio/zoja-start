@@ -31,7 +31,9 @@ Dwie uwagi:
 
 ## Aktualizacja do nowszej wersji
 
-Twoje dane są w folderach `firma`, `sprawy`, `dziennik`, `gotowe`, `teczka`. Przy aktualizacji zrób najpierw kopię (`/koniec`), a z nowej paczki skopiuj tylko: `CLAUDE.md`, `CZYTAJ.md`, `WERSJA.txt`, folder `.claude` i folder `narzedzia`. Folderów z danymi nie nadpisuj. Jeśli w folderze `firma` nie masz pliku `rachunki.md`, skopiuj go z nowej paczki.
+Od wersji 0.21.0 wystarczy napisać `/aktualizuj`: Zoja zapyta GitHuba o najnowsze wydanie, pokaże, co się zmieni, sprawdzi sumę pobranego pliku i po Twoim „tak” podmieni swoje instrukcje. Dane firmy zostają, a poprzednia wersja czeka w `narzedzia\poprzednia-wersja.zip` („cofnij aktualizację”).
+
+Z wersji starszej niż 0.21.0 pierwszą aktualizację robisz ręcznie. Twoje dane są w folderach `firma`, `sprawy`, `dziennik`, `gotowe`, `teczka`. Zrób najpierw kopię (`/koniec`), a z nowej paczki skopiuj tylko: `CLAUDE.md`, `CZYTAJ.md`, `WERSJA.txt`, folder `.claude` i folder `narzedzia`. Folderów z danymi nie nadpisuj. Jeśli w folderze `firma` nie masz pliku `rachunki.md`, skopiuj go z nowej paczki.
 
 Jeśli masz wersję 0.10.0: przed aktualizacją zmień nazwę folderu `szuflada` na `teczka`, a pliku `narzedzia\kopia-szuflady.txt` (jeśli istnieje) na `kopia-teczki.txt`. Nowe wiersze dziennika mają datę w nawiasie kwadratowym; starych nie trzeba poprawiać.
 
